@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">NÂNG CAO 01</string>
+    <string name="location_title">Location</string>
+    <string name="location_desc">Allow maps to access your location whiloe you use the app?</string>
+    <string name="location_action">Allow</string>
+
+    <string name="notification_title">Notification</string>
+    <string name="notification_desc">Please enable notifications to receive updates and reminders</string>
+    <string name="notification_action">Turn on</string>
+
+    <string name="camera_title">Camera</string>
+    <string name="camera_desc">We need access to your camera to scan QR codes</string>
+    <string name="camera_action">Turn on</string>
+
+    <string name="skip_for_now">Skip for now</string>
+    <string name="login">Login</string>
+    <string name="continue_without_account">Continue without account</string>
+</resources>
